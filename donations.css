@@ -1,0 +1,75 @@
+/* =========================
+   DONATION OPTIONS PAGE
+========================= */
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    background: #f5f2ec;
+}
+
+/* MAIN WRAPPER */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+    text-align: center;
+    padding: 20px;
+}
+
+/* SMALL LABEL ("OPTION") */
+.label {
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #666;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+/* CARD BOX */
+.card {
+    background: #ffffff;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    width: 100%;
+    max-width: 500px;
+}
+
+/* TITLE INSIDE CARD */
+.card h2 {
+    font-size: 22px;
+    margin-bottom: 30px;
+    color: #000;
+}
+
+/* BUTTONS (your .btn class) */
+.btn {
+    display: block;
+    width: 95%;
+    padding: 18px;
+    margin: 12px 0;
+
+    background: linear-gradient(to right, #40c4ff, #81d4fa);
+    color: #ffffff;
+
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    border-radius: 50px;
+    transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+.btn:active {
+    transform: translateY(0);
+}

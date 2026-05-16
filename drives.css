@@ -1,0 +1,104 @@
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    padding: 20px;
+    background: #000;
+    color: #fff;
+    text-align: center;
+}
+
+.site-name {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* =========================
+   HERO BASE
+========================= */
+
+.hero {
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+
+/* dark overlay */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+}
+
+.hero h1 {
+    position: relative;
+    font-size: 32px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    z-index: 1;
+}
+
+/* =========================
+   DRIVE IMAGES
+========================= */
+
+.hero-education {
+    background-image: url("images/education.jpg");
+}
+
+.hero-feed {
+    background-image: url("images/hungry.jpg");
+}
+
+.hero-disaster {
+    background-image: url("images/disaster.jpg");
+}
+
+/* =========================
+   MISSION TEXT
+========================= */
+
+.mission-text {
+    max-width: 800px;
+    margin: 30px auto;
+    text-align: center;
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    padding: 0 20px;
+}
+
+/* =========================
+   ACTION BUTTON
+========================= */
+
+.actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.donate-now {
+    display: inline-block;
+    padding: 15px 40px;
+    background: linear-gradient(90deg, #40c4ff, #81d4fa);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.2s ease;
+}
+
+.donate-now:hover {
+    transform: scale(1.03);
+    opacity: 0.9;
+}

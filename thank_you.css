@@ -1,0 +1,73 @@
+/* =========================
+   THANK YOU PAGE
+========================= */
+
+body {
+    margin: 0;
+    font-family: 'Catamaran', sans-serif;
+
+    /* BACKGROUND IMAGE */
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+}
+
+/* DARK OVERLAY */
+.overlay {
+    width: 100%;
+    min-height: 100vh;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CENTER CONTENT */
+.container {
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+/* HEADING */
+.container h1 {
+    font-family: Georgia, serif;
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+}
+
+/* PARAGRAPH */
+.container p {
+    font-size: 1.1rem;
+    margin-bottom: 35px;
+    color: #f0f0f0;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 14px 35px;
+
+    border-radius: 50px;
+    text-decoration: none;
+
+    background: linear-gradient(to right, #40c4ff, #81d4fa);
+    color: white;
+
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    transition: 0.2s ease;
+}
+
+/* BUTTON HOVER */
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.92;
+}

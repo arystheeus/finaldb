@@ -1,0 +1,112 @@
+/* =========================
+   MONEY DONATION PAGE
+========================= */
+
+body {
+    margin: 0;
+    font-family: 'Catamaran', sans-serif;
+    background: #f5f2ec;
+}
+
+/* Wrapper */
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* Main form box */
+.amount-box {
+    background: #fff;
+    width: 100%;
+    max-width: 850px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* Headings */
+.amount-box h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 20px;
+}
+
+.amount-box h3 {
+    font-family: Georgia, serif;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* rows */
+.row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+/* inputs */
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+    font-size: 0.95rem;
+}
+
+/* labels */
+label {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+}
+
+/* checkbox */
+.checkbox {
+    margin: 20px 0;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+/* buttons container */
+.buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* cancel button */
+.cancel {
+    padding: 10px 25px;
+    border-radius: 20px;
+    border: 1px solid #999;
+    background: transparent;
+    cursor: pointer;
+    color: #666;
+}
+
+/* submit button (FIXED: works for BOTH button and input types) */
+.submit,
+button.submit,
+input.submit {
+    background: linear-gradient(to right, #40c4ff, #81d4fa);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 30px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.2s ease;
+}
+
+/* hover effect */
+.submit:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
